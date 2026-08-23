@@ -50,7 +50,7 @@
 <div align="center">
 
 <a href="https://64yadav.github.io/DigiVaani">
-<img width="70%" src="https://github-readme-stats.vercel.app/api/pin/?username=64Yadav&repo=DigiVaani&theme=tokyonight&hide_border=true"/>
+<img width="70%" src="https://github-stats-extended.vercel.app/api/pin/?username=64Yadav&repo=DigiVaani&theme=tokyonight&hide_border=true"/>
 </a>
 
 </div>
@@ -68,10 +68,10 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=64Yadav&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%"/>
+<img src="https://github-stats-extended.vercel.app/api?username=64Yadav&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%"/>
 <img src="https://github-readme-streak-stats.demolab.com/?user=64Yadav&theme=tokyonight&hide_border=true" width="48%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=64Yadav&layout=compact&theme=tokyonight&hide_border=true" width="50%"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=64Yadav&layout=compact&theme=tokyonight&hide_border=true" width="50%"/>
 
 </div>
 
