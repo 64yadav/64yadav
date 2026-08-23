@@ -50,9 +50,8 @@
 <div align="center">
 
 <a href="https://64yadav.github.io/DigiVaani">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=64Yadav&repo=DigiVaani&theme=tokyonight&hide_border=true"/>
+<img width="70%" src="https://github-readme-stats.vercel.app/api/pin/?username=64Yadav&repo=DigiVaani&theme=tokyonight&hide_border=true"/>
 </a>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=64Yadav&repo=DigiVaani-PC-Doctor&theme=tokyonight&hide_border=true"/>
 
 </div>
 
