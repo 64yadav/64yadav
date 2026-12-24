@@ -1,86 +1,102 @@
 <div align="center">
 
-<!-- Animated wave header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:22D3EE&height=200&section=header&text=64%20YADAV&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Data%20Analyst%20%7C%20Founder%20%40%20DigiVaani64&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:155E83,100:1CA9C9&height=210&section=header&text=Ranjeet%20Yadav&fontSize=55&fontColor=ffffff&fontAlignY=36&desc=Aspiring%20Data%20Analyst&descSize=20&descAlignY=57" width="100%" alt="Ranjeet Yadav - Aspiring Data Analyst"/>
 
-<!-- Animated typing intro -->
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=24&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=650&lines=Turning+raw+data+into+clear+decisions;Self-taught+in+Excel%2C+SQL%2C+Power+BI+%26+Python;Building+DigiVaani64+%E2%80%94+Bihar's+Digital+Growth+Partner;Always+shipping+something+new+%F0%9F%9A%80" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=2800&pause=900&color=1CA9C9&center=true&vCenter=true&width=600&lines=Excel+%7C+SQL+%7C+Power+BI+%7C+Python;Turning+raw+data+into+dashboards;Open+to+Data+Analyst+roles" alt="Excel, SQL, Power BI, Python"/>
 
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=64Yadav&color=0EA5E9&style=for-the-badge&label=PROFILE+VIEWS)
-![Status](https://img.shields.io/badge/status-open%20to%20opportunities-brightgreen?style=for-the-badge)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yadav64data@gmail.com)
+[![Website](https://img.shields.io/badge/Website-DigiVaani64-155E83?style=for-the-badge&logo=googlechrome&logoColor=white)](https://64yadav.github.io/DigiVaani)
+[![Telegram](https://img.shields.io/badge/Telegram-Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/digivaani64bot)
 
 </div>
 
 ---
 
-### 🚀 About
+## 🚀 About Me
 
-- 🔎 Self-taught in **Excel, Power BI, SQL & Python** — currently sharpening skills for a **Data Analyst** role
-- 🏗️ Founder of **[DigiVaani64](https://64yadav.github.io/DigiVaani)** — free tools, scripts & courses for small businesses and students in Bihar
-- 📊 Enjoy turning messy spreadsheets and raw data into dashboards that actually answer a question
-- 🤖 Also build automation — Telegram bots, PC optimization scripts, Termux/Android tooling
-- 🌱 Currently learning: advanced Pandas, DAX, and cloud basics
+- 🎓 B.Com background, self-taught in **Excel, SQL, Power BI and Python**
+- 🎯 Working towards a **Data Analyst** role
+- 🏗️ Founder of **DigiVaani64**, digital services for small businesses and students in Bihar
+- 🌱 Currently learning: **Pandas, DAX and cloud basics**
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
-![Excel](https://img.shields.io/badge/-Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Excel](https://img.shields.io/badge/📗_Excel-217346?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/📊_Power_BI-F2C811?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
 ---
 
+## 📂 Featured Projects
 
-### 📂 Featured Projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Project | Tools | What it does |
-|---|---|---|
-| [Global GDP per Capita Dashboard](https://github.com/64yadav/global-gdp-per-capita-dashboard) | Excel, Power Query | GDP per capita trends and country rankings, 1960–2021 |
-| [E-commerce SQL Analysis](https://github.com/64yadav/ecommerce-sql-business-analysis) | MySQL | Customer, product and revenue analysis |
-| [Sales Performance Dashboard](https://github.com/64yadav/Power-BI-1st-Project) | Power BI, DAX | Sales, revenue and profit dashboard |
-| [E-commerce Sales & Profit Analytics](https://github.com/64yadav/Data-Analyst-Projects) | Python, NumPy | Product and monthly profit analysis |
+### 🌍 Global GDP per Capita
+<a href="https://github.com/64yadav/global-gdp-per-capita-dashboard">
+<img src="https://raw.githubusercontent.com/64yadav/global-gdp-per-capita-dashboard/main/dashboard.png" alt="GDP per capita dashboard"/>
+</a>
+
+`Excel` `Power Query` `Pivot Tables`<br/>
+GDP per capita trends and country rankings, 1960–2021.
+
+</td>
+<td width="50%" valign="top">
+
+### 📈 Sales Performance
+<a href="https://github.com/64yadav/Power-BI-1st-Project">
+<img src="https://raw.githubusercontent.com/64yadav/Power-BI-1st-Project/main/Dashboard.png" alt="Sales performance dashboard"/>
+</a>
+
+`Power BI` `DAX` `Power Query`<br/>
+Interactive view of sales, revenue, profit and products.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛒 E-commerce SQL Analysis
+`MySQL`<br/>
+24 business questions on customers, revenue, payments and orders.
+
+[**View project →**](https://github.com/64yadav/ecommerce-sql-business-analysis)
+
+</td>
+<td width="50%" valign="top">
+
+### 🐍 Sales & Profit Analytics
+`Python` `NumPy` `Jupyter`<br/>
+Which products and months drive revenue, and where margins are weak.
+
+[**View project →**](https://github.com/64yadav/Data-Analyst-Projects)
+
+</td>
+</tr>
+</table>
 
 ---
-### 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=64Yadav&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%"/>
-<img src="https://github-readme-streak-stats.demolab.com/?user=64Yadav&theme=tokyonight&hide_border=true" width="48%"/>
+**📬 Open to Data Analyst opportunities:** yadav64data@gmail.com
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=64Yadav&layout=compact&theme=tokyonight&hide_border=true" width="50%"/>
-
-</div>
-
-<!-- Contribution snake animation -->
-<div align="center">
-<img src="https://raw.githubusercontent.com/64Yadav/64Yadav/output/github-contribution-grid-snake.svg" width="100%"/>
-</div>
-
----
-
-### 📬 Connect
-
-<div align="center">
-
-[![Telegram](https://img.shields.io/badge/Telegram-Join%20Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/digivaani64bot)
-[![Website](https://img.shields.io/badge/Website-DigiVaani64-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://64yadav.github.io/DigiVaani)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1CA9C9,50:155E83,100:0F2027&height=110&section=footer" width="100%" alt=""/>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,100:0EA5E9&height=120&section=footer" width="100%"/>
