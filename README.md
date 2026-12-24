@@ -18,7 +18,7 @@
 
 I am a B.Com graduate from **LNMU Darbhanga, Bihar**, self-taught in data analytics and working towards a **Data Analyst** role.
 
-| | |
+| Area | Details |
 |---|---|
 | 📊 **What I do** | Data cleaning, analysis, visualisation and dashboards |
 | 🏗️ **Business** | Founder of [DigiVaani](https://github.com/digivaani64-hub): websites, bots, data dashboards and skill courses |
@@ -72,7 +72,7 @@ I am a B.Com graduate from **LNMU Darbhanga, Bihar**, self-taught in data analyt
 ## 🎓 Training
 
 **Data Analyst Program** | HyperTech Global Technologies<br/>
-Completed: November 2026 • 💼 Open to Data Analyst opportunities
+Completed: November 2026
 
 ---
 ## 📂 Featured Projects
