@@ -4,41 +4,69 @@
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=2800&pause=900&color=1CA9C9&center=true&vCenter=true&width=600&lines=Excel+%7C+SQL+%7C+Power+BI+%7C+Python;Turning+raw+data+into+dashboards;Open+to+Data+Analyst+roles" alt="Excel, SQL, Power BI, Python"/>
 
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yadav64data@gmail.com)
-[![Website](https://img.shields.io/badge/Website-DigiVaani64-155E83?style=for-the-badge&logo=googlechrome&logoColor=white)](https://64yadav.github.io/DigiVaani)
-[![Telegram](https://img.shields.io/badge/Telegram-Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/digivaani64bot)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919241655524)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=yadav64data@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-@DigiVaani64-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/DigiVaani64)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-155E83?style=for-the-badge&logo=googlechrome&logoColor=white)](https://64yadav.github.io/64__yadav/)
+[![DigiVaani](https://img.shields.io/badge/GitHub-DigiVaani-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/digivaani64-hub)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 B.Com background, self-taught in **Excel, SQL, Power BI and Python**
-- 🎯 Working towards a **Data Analyst** role
-- 🏗️ Founder of **DigiVaani64**, digital services for small businesses and students in Bihar
-- 🌱 Currently learning: **Pandas, DAX and cloud basics**
+I am a B.Com graduate from **Samastipur, Bihar**, self-taught in data analytics and working towards a **Data Analyst** role.
+
+| | |
+|---|---|
+| 📊 **What I do** | Data cleaning, analysis, visualisation and dashboards |
+| 🏗️ **Business** | Founder of [DigiVaani](https://github.com/digivaani64-hub): websites, bots, data dashboards and skill courses |
+| 🌱 **Learning now** | Advanced DAX and cloud basics |
 
 ---
 
-## 🛠️ Tech Stack
+## 🔄 How I Work
 
 <div align="center">
 
-![Excel](https://img.shields.io/badge/📗_Excel-217346?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/📊_Power_BI-F2C811?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+**Collect** ➜ **Clean** ➜ **Analyse** ➜ **Visualise** ➜ **Explain**
 
+</div>
+
+---
+
+## 🛠️ Skills
+
+**Spreadsheets &amp; BI**<br/>
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query-0E6B3A?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-B8860B?style=for-the-badge)
+
+**Database**<br/>
+![SQL](https://img.shields.io/badge/SQL-155E83?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Programming**<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+**Python Libraries**<br/>
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+
+**Core**<br/>
+![Statistics](https://img.shields.io/badge/Statistics-6A5ACD?style=for-the-badge)
+
+**Web (also worked with)**<br/>
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
 
 ---
 
@@ -95,7 +123,8 @@ Which products and months drive revenue, and where margins are weak.
 
 <div align="center">
 
-**📬 Open to Data Analyst opportunities:** yadav64data@gmail.com
+**📬 Open to Data Analyst opportunities**<br/>
+📧 yadav64data@gmail.com
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1CA9C9,50:155E83,100:0F2027&height=110&section=footer" width="100%" alt=""/>
 
