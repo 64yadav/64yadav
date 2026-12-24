@@ -16,7 +16,7 @@
 
 ## 👨‍💻 About Me
 
-I am a B.Com graduate from **Samastipur, Bihar**, self-taught in data analytics and working towards a **Data Analyst** role.
+I am a B.Com graduate from **LNMU Darbhanga, Bihar**, self-taught in data analytics and working towards a **Data Analyst** role.
 
 | | |
 |---|---|
