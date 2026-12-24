@@ -45,25 +45,17 @@
 
 ---
 
+
 ### 📂 Featured Projects
 
-<div align="center">
-
-<a href="https://64yadav.github.io/DigiVaani">
-<img width="70%" src="https://github-stats-extended.vercel.app/api/pin/?username=64Yadav&repo=DigiVaani&theme=tokyonight&hide_border=true"/>
-</a>
-
-</div>
-
-| Project | What it does |
-|---|---|
-| 🌐 **[DigiVaani](https://64yadav.github.io/DigiVaani)** | Course catalog, free notes & tool downloads for Bihar's students/businesses |
-| 🩺 **DigiVaani PC Doctor** | Windows optimization utility — junk cleanup, RAM optimization, one-click fixes |
-| 🤖 **DigiManagerBot** | Telegram group management bot — captcha, moderation, FAQ auto-reply |
-| 📉 **Cart Abandonment Analysis** | End-to-end data project — SQL extraction → Python analysis → chart-based insights |
+| Project | Tools | What it does |
+|---|---|---|
+| [Global GDP per Capita Dashboard](https://github.com/64yadav/global-gdp-per-capita-dashboard) | Excel, Power Query | GDP per capita trends and country rankings, 1960–2021 |
+| [E-commerce SQL Analysis](https://github.com/64yadav/ecommerce-sql-business-analysis) | MySQL | Customer, product and revenue analysis |
+| [Sales Performance Dashboard](https://github.com/64yadav/Power-BI-1st-Project) | Power BI, DAX | Sales, revenue and profit dashboard |
+| [E-commerce Sales & Profit Analytics](https://github.com/64yadav/Data-Analyst-Projects) | Python, NumPy | Product and monthly profit analysis |
 
 ---
-
 ### 📊 GitHub Stats
 
 <div align="center">
