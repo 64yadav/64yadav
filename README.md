@@ -69,7 +69,12 @@ I am a B.Com graduate from **LNMU Darbhanga, Bihar**, self-taught in data analyt
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
+## 🎓 Training
 
+**Data Analyst Program** | HyperTech Global Technologies<br/>
+Completed: November 2026 • 💼 Open to Data Analyst opportunities
+
+---
 ## 📂 Featured Projects
 
 <table>
